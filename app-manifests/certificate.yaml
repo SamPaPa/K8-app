@@ -6,8 +6,8 @@ metadata:
 spec:
   secretName: frontend-tls-secret
   dnsNames:
-    - your-domain
-    - api.your-domain
+    - chijioke.store
+    - api.chijioke.store
   issuerRef:
     name: letsencrypt-prod
     kind: ClusterIssuer

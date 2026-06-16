@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: samosung/backend:latest
+        image: 147997119508.dkr.ecr.us-east-1.amazonaws.com/backend:latest
         ports:
           - containerPort: 3500
         env:
